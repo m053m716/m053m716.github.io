@@ -1,0 +1,62 @@
+{% comment %} Shared by /privacy/ and /terms/. {% endcomment %}
+<script>
+(function () {
+  /* Without script every panel is shown in sequence; with it they become tabs.
+     Deep links: /privacy/#chr, #arcade, #tablet, #myo, #about. */
+  var tablist = document.querySelector('.privacy-tabs');
+  if (!tablist) { return; }
+  var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
+
+  function panelFor(tab) {
+    return document.getElementById(tab.getAttribute('aria-controls'));
+  }
+
+  function select(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      panelFor(t).hidden = !on;
+    });
+    if (focus) { tab.focus(); }
+  }
+
+  function fromHash() {
+    var id = (window.location.hash || '').replace('#', '');
+    var match = null;
+    tabs.forEach(function (t) {
+      if (!match && id && (t.getAttribute('aria-controls') === id || panelFor(t).querySelector('[id="' + id + '"]'))) {
+        match = t;
+      }
+    });
+    select(match || tabs[0], false);
+    if (match && id !== match.getAttribute('aria-controls')) {
+      var target = document.getElementById(id);
+      if (target) { target.scrollIntoView(); }
+    }
+  }
+
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () {
+      select(tab, false);
+      history.replaceState(null, '', '#' + tab.getAttribute('aria-controls'));
+    });
+    tab.addEventListener('keydown', function (e) {
+      var j = null;
+      if (e.key === 'ArrowRight') { j = (i + 1) % tabs.length; }
+      else if (e.key === 'ArrowLeft') { j = (i - 1 + tabs.length) % tabs.length; }
+      else if (e.key === 'Home') { j = 0; }
+      else if (e.key === 'End') { j = tabs.length - 1; }
+      if (j !== null) {
+        e.preventDefault();
+        select(tabs[j], true);
+        history.replaceState(null, '', '#' + tabs[j].getAttribute('aria-controls'));
+      }
+    });
+  });
+
+  tablist.hidden = false;
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+})();
+</script>

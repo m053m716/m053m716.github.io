@@ -1,5 +1,7 @@
 <!-- start custom footer snippets -->
-<a href="/sitemap/">Sitemap</a>
+<a href="/sitemap/">Sitemap</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a>
+{% comment %} Google Analytics loads only when a tracking ID is configured; /privacy/ states that this site runs no analytics. {% endcomment %}
+{% if site.analytics.google.tracking_id %}
 <script type="text/javascript">
     var _gaq = _gaq || [];
     _gaq.push(['_setAccount', '{{ site.analytics.google.tracking_id }}']);
@@ -23,3 +25,4 @@
     ga('create', '{{ site.analytics.google.tracking_id }}', 'auto');
     ga('send', 'pageview');
 </script>
+{% endif %}

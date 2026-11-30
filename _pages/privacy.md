@@ -1,107 +1,257 @@
 ---
 permalink: /privacy/
 title: "Privacy Policy"
-modified: 2023-01-23
+modified: 2026-11-30
 ---
 
 {% include base_path %}
-{% include toc %}
 
-## Privacy Policy
+{% include policy-tabs/style.html %}
 
-The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
+<p class="privacy-intro">This page collects the privacy policies for the websites and apps I operate. Select a site or app below. Each site also serves its own policy at its <code>/privacy</code> address; where a site's own policy and this page differ, the site's own policy applies. Terms of use are on the <a href="{{ base_path }}/terms/">terms page</a>.</p>
 
-First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+<div class="privacy-wrap" markdown="1">
 
-### Log Files
+{% include policy-tabs/tablist.html %}
 
-Like many other websites, this site uses log files to help learn about when, from where, and how often traffic flows to this site. The information in these log files include:
+<!-- ───────────────────────────── CHR Tasks ───────────────────────────── -->
+<div class="privacy-panel" id="chr" role="tabpanel" aria-labelledby="tab-chr" tabindex="0" markdown="1">
 
-* Internet Protocol addresses (IP)
-* Types of browser
-* Internet Service Provider (ISP)
-* Date and time stamp
-* Referring and exit pages
-* Number of clicks
+## CHR Tasks (chr.nml.wtf)
 
-All of this information is not linked to anything that is personally identifiable.
+<p class="privacy-meta"><span>Applies to: the browser-based research tasks at chr.nml.wtf</span><span>Effective: 2024-09-05</span><span>Updated: 2026-02-05</span><span>Site copy: <a href="https://chr.nml.wtf/privacy">chr.nml.wtf/privacy</a></span></p>
 
-### Cookies and Web Beacons
+The CHR (Click-Hold-Release) site hosts browser-based behavioral tasks used in research on human input devices. This policy describes what is collected when you run a task and submit its results, and how that data is used.
 
-When you visit this site "convenience" cookies are stored on your computer when you submit a comment to help you log in faster to [Disqus](http://disqus.com) the next time you leave a comment.
+### Data collected
 
-Third-party advertisers may also place and read cookies on your browser and/or use web beacons to collect information. This site has no access or control over these cookies. You should review the respective privacy policies on any and all third-party ad servers for more information regarding their practices and how to opt-out.
+When you select **Submit** at the end of a task, the following is stored:
 
-If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers' websites.
+- **Session information**
+  - The identifier you enter in the form
+  - Average click time and average release time
+  - Trial completion and accuracy
+  - The task you ran, and the date and time of the session
+  - The input method used during the session
+  - Detailed, timestamped binary logs of task state and input state
+- **IP address and approximate location.** Your IP address is sent to [ipinfo.io](https://ipinfo.io) to look up city, region, country and Internet service provider. The IP address and the returned location are stored with the session.
+- **Device information.** Device type, browser version and operating system, used to keep the tasks working across devices.
 
-#### Google Analytics
+### Access logs and sign-in
 
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](http://www.google.com/analytics/learn/privacy.html).
+- **Request metadata.** The server records IP address, timestamp and requested path for each request, for security monitoring, debugging and audit logging.
+- **Cloudflare Access.** Protected parts of the site require sign-in through Cloudflare Access with a one-time code sent to your email. The verified email address is forwarded to the task server and recorded in the access logs for security, auditing and administration.
 
-## CardGame2D Test Game ##
-The following privacy policy applies to the test CardGame2D app on the Google Play Store.  
+### Use of the data
 
-### Privacy Policy ###
+- **Performance tracking:** reaction times, accuracy and overall score for each session.
+- **Research and development:** de-identified data informs the design, difficulty and usability of future tasks.
+- **Technical support:** browser- or device-specific problems are diagnosed from the device information.
 
-Max Murphy built the CardGame2D app as a Free app. This SERVICE is provided by Max Murphy at no cost and is intended for use as is.
+### Retention, security and sharing
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+Data is retained as long as needed for these purposes and for legal, accounting or reporting obligations. De-identified data may be kept indefinitely for research. Physical, electronic and administrative safeguards protect the stored data. Personal data is not shared with third parties for marketing. De-identified, aggregated data may be shared for research and academic purposes.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+### Your rights
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at CardGame2D unless otherwise defined in this Privacy Policy.
+You may request access to your data, request deletion of personal data (for example, your identifier or IP address), or withdraw consent to further collection. Withdrawing consent may affect participation in future tasks.
 
-**Information Collection and Use**
+### Contact
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to Google Play Account. The information that I request will be retained on your device and is not collected by me in any way.
+info at nml dot wtf
 
-The app does use third-party services that may collect information used to identify you.
+</div>
 
-Link to the privacy policy of third-party service providers used by the app
+<!-- ───────────────────────────── Muse Arcade ───────────────────────────── -->
+<div class="privacy-panel" id="arcade" role="tabpanel" aria-labelledby="tab-arcade" tabindex="0" markdown="1">
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
+## Muse Arcade (arcade.murphylab.net)
 
-**Log Data**
+<p class="privacy-meta"><span>Applies to: the Muse Arcade lobby and its eleven games</span><span>Updated: 30 November 2026</span><span>Site copy (game by game): <a href="https://arcade.murphylab.net/privacy">arcade.murphylab.net/privacy</a></span></p>
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+Muse Arcade is operated primarily for academic research. It hosts a shared lobby and eleven games, each of which is a separate research task with its own database. The arcade's own policy page is generated from the running server's configuration and lists what each game records; it is the authoritative version.
 
-**Cookies**
+### Purposes
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+1. **Academic research.** Studying how people learn and control games, including with experimental input devices such as myoelectric (EMG) interfaces, by relating inputs, game state and outcomes over time.
+2. **Usage and interest.** Measuring how much the arcade is used and which games hold players' interest.
+3. **Running the arcade.** Sign-in, saved progress, leaderboards and replays, the shared lobby, tickets and the shop.
 
-This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+The data is not sold, not used for advertising, and not shared with advertisers or data brokers. The arcade loads no third-party tracking scripts.
 
-**Service Providers**
+### Recorded for every signed-in account
 
-I may employ third-party companies and individuals due to the following reasons:
+| Category | What is recorded | Visible to |
+|---|---|---|
+| Sign-in identity | Your email address, as verified by the site's Cloudflare Access login. | The arcade's operators |
+| Arcade account | Lobby username, equipped avatar skin, owned items, ticket balance and history, Claw Machine plays and prizes, finished tutorials, lobby detail setting, last Player chosen. | Username, skin and worn trophy are shown to other players in the lobby |
+| Players and controls | Player names you create, which games each Player appears in, and each Player's control settings. | You and the operators; Player names appear on leaderboards |
+| Game results | Each game's runs, scores and replays for your Players. | Leaderboard rows and replays are visible to every signed-in player |
+| Live lobby presence | While the lobby is open: avatar position, facing, speed and current cabinet. The relay keeps these events for 60 seconds. | Other players in the lobby at the same time |
+| Page visits and focus time | For each lobby, game, profile or install page you open: your email, the page path (never its query string), open and close times, and when the tab was visible and focused, reported every 15 seconds. | You (visit history on your profile page) and the administrators |
 
-*   To facilitate our Service;
-*   To provide the Service on our behalf;
-*   To perform Service-related services; or
-*   To assist us in analyzing how our Service is used.
+### Per-game data
 
-I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+Each game saves its own results on the arcade server: Player name, run outcomes and scores, and for most games a frame recording used for replays. The games are Flappy Bot, Voxel Rush, Kernel Panic, Survival Agent, Cloud Dash, Token Hero, MUSE MAN: Server Breakout, Autonomy Run: Temple of Prompts, Agentfall, Schema Blaster and THIS IS ART. THIS IS ART also stores your drawing projects; skins and prizes you publish from it are visible to other players. The [arcade's privacy page](https://arcade.murphylab.net/privacy) lists the fields each game saves.
 
-**Security**
+### Research recordings (CTRL-R)
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+Detailed recordings occur only when a CTRL-R research pipeline runs on the machine you play on and the browser is opted in (or the arcade is served from that machine). The browser connects to the pipeline directly; the arcade server does not receive the recording.
 
-**Links to Other Sites**
+- Each run is recorded to an HDF5 file by the pipeline, labelled with the participant ID and session block the pipeline assigns.
+- Recordings contain game state, key presses and releases, pointer movement (up to 20 times a second) and a periodic score report, alongside any sensor signals the pipeline records, such as EMG or motion sensors.
+- Keystrokes typed into text fields are never recorded.
+- In the lobby, the pipeline also receives movements between cabinets, with your email and last chosen Player.
+- Annotations produced while no pipeline is connected are discarded.
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+### Cookies, browser storage and service providers
 
-**Children’s Privacy**
+Game settings, saved progress, the research-link opt-in and the lobby's resume token are kept in your browser's storage. Cloudflare Access verifies your identity at sign-in. The site is delivered through Cloudflare, which processes each request (including your IP address) and may collect aggregate page-load statistics.
 
-These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do the necessary actions.
+### Your choices
 
-**Changes to This Privacy Policy**
+- **Play without research recording:** open `/?ctrlr=off` to switch the research link off in your browser, or choose *Play without recording* when a game asks.
+- **Review your records:** your profile page lists your Players and your visit history.
+- **Delete a Player:** deleting a Player on your profile page removes its runs and replays from every game.
+- **Deletion or a copy of your data:** contact the arcade's operators. Records already included in a research dataset are handled under that study's data procedures.
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
+</div>
 
-This policy is effective as of 2023-01-23
+<!-- ───────────────────────────── TabletHID ───────────────────────────── -->
+<div class="privacy-panel" id="tablet" role="tabpanel" aria-labelledby="tab-tablet" tabindex="0" markdown="1">
 
-**Contact Us**
+## TabletHID (tablet.nml.wtf)
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at max.murphy11@gmail.com.
+<p class="privacy-meta"><span>Applies to: TabletHID for Android and TabletHID for iOS</span><span>Updated: May 2026</span><span>Site copy: <a href="https://tablet.nml.wtf/privacy">tablet.nml.wtf/privacy</a></span></p>
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+TabletHID turns an Android or iOS tablet into a Bluetooth HID peripheral (mouse, gamepad and keyboard macros). Core input control is local Bluetooth between your device and your host computer. There are no accounts, no analytics and no advertising. The optional Community Configs feature makes network requests only when you browse, apply or upload shared layouts.
+
+### Data collected
+
+For core Bluetooth control, nothing is collected:
+
+- No names, email addresses or account information
+- No usage analytics or crash telemetry
+- No location data
+- No advertising identifiers
+- No device or config data sent to a TabletHID server unless you use Community Configs
+
+### Bluetooth
+
+The app uses your device's Bluetooth hardware to act as a BLE HID-over-GATT peripheral. Input reports are sent directly to the paired host computer and are never sent to any server. The iOS transport is experimental.
+
+- **Android permissions:** `BLUETOOTH_ADVERTISE`, `BLUETOOTH_CONNECT` and `BLUETOOTH_SCAN`, to advertise as a Bluetooth LE peripheral and connect to the host. A foreground service with a persistent notification keeps the connection alive while the screen is off; it performs no network activity.
+- **iOS:** Bluetooth access, for the same purpose.
+- **Network:** Android requests `INTERNET` only for Community Configs. iOS uses standard HTTPS for the same feature.
+
+### Local storage
+
+Configuration preferences (sensitivity, button layout, keyboard macros, profiles, Bluetooth/HoG server name, onboarding flag, last connected host address) are saved on the device (SharedPreferences on Android, UserDefaults on iOS), together with a cache of Community Config records you browse. They leave the device only if you upload a Community Config.
+
+### Community Configs
+
+Community Configs are optional and user-initiated.
+
+- **Browsing** requests public layout records from the TabletHID server.
+- **Applying** a config requests that record by ID and increments its public download count. No accounts are used, and who applied a config is not stored.
+- **Uploading** sends the profile name, layout/config JSON, optional description, tags, category, app version, device model or hardware identifier, OS version or API level, and screen dimensions and density. Uploaded configs are public, including the device/OS summary and screen metadata. Do not put personal information in the profile name, description, tags or category.
+
+Uploaded text is user-generated and not pre-screened. Inappropriate content may be removed or edited when detected. The Community Configs server runs behind Cloudflare, which may process request IP addresses for routing, abuse prevention and rate limiting. These requests are not used for advertising or tracking.
+
+### Third parties and children
+
+TabletHID integrates no third-party SDKs, analytics services or advertising networks. It does not knowingly collect information from children under 13.
+
+### Contact
+
+[github.com/Neuro-Mechatronics-Interfaces/TabletHID](https://github.com/Neuro-Mechatronics-Interfaces/TabletHID)
+
+</div>
+
+<!-- ───────────────────────────── MyoHID ───────────────────────────── -->
+<div class="privacy-panel" id="myo" role="tabpanel" aria-labelledby="tab-myo" tabindex="0" markdown="1">
+
+## MyoHID (myo.nml.wtf)
+
+<p class="privacy-meta"><span>Applies to: MyoHID for Android and MyoHID for iOS</span><span>Updated: June 2026</span><span>Site copy: <a href="https://myo.nml.wtf/privacy">myo.nml.wtf/privacy</a></span></p>
+
+MyoHID connects to a Mudra band over Bluetooth LE and turns calibrated myoelectric gestures into mouse, keyboard and gamepad input (BLE HID-over-GATT). Signal processing and gesture-model training run on your device. There are no accounts, no analytics and no advertising. Network requests occur only when you configure and use an optional mudra-gateway server.
+
+### Data collected
+
+For core gesture control, nothing is collected:
+
+- No names, email addresses or account information
+- No usage analytics or crash telemetry
+- No location data
+- No advertising identifiers
+- No signal or gesture data sent to any server operated by us
+
+### Bluetooth
+
+The app discovers and connects to Mudra bands and subscribes to their EMG, IMU, battery and control notifications. This data is processed on the device to decode gestures and drive controller modes. On Android the app requests `BLUETOOTH_CONNECT` and `BLUETOOTH_SCAN`; on iOS it requests Bluetooth access for the same purpose.
+
+### Local storage
+
+Preferences, calibration data and trained gesture models (gesture, tap and thumb models with their metadata) are saved on the device. Signal recordings you capture are stored locally unless you configure a gateway and choose to upload them.
+
+### mudra-gateway uploads
+
+mudra-gateway is an optional, self-hosted companion service, typically a computer on your own network or one operated by your lab. When you configure a gateway address, the app can upload signal recordings and task-event logs to it and browse session history, metrics and models from it. Requests go only to the address you configure; there is no central collection server. The operator of that gateway is responsible for the data stored there.
+
+### Third parties and children
+
+MyoHID integrates no third-party SDKs, analytics services or advertising networks. It does not knowingly collect information from children under 13.
+
+### Contact
+
+[github.com/Neuro-Mechatronics-Interfaces/NML-Mudra](https://github.com/Neuro-Mechatronics-Interfaces/NML-Mudra)
+
+</div>
+
+<!-- ───────────────────────────── This site ───────────────────────────── -->
+<div class="privacy-panel" id="about" role="tabpanel" aria-labelledby="tab-about" tabindex="0" markdown="1">
+
+## This site (about.murphylab.net)
+
+<p class="privacy-meta"><span>Applies to: about.murphylab.net</span><span>Updated: 30 November 2026</span></p>
+
+This is a static personal website. It has no accounts, forms, comments, advertising or analytics, and sets no cookies.
+
+### Hosting
+
+The site is hosted on GitHub Pages. GitHub receives standard request data, including your IP address, to serve and secure the site. See the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+### Third-party resources
+
+Pages load an animation library from `cdn.jsdelivr.net`, MathJax from `cdnjs.cloudflare.com` and the site icon from `raw.githubusercontent.com`. Those providers receive the request, including your IP address and browser user agent, when your browser fetches the files. Links to other sites lead to services with their own privacy policies.
+
+### Browser storage
+
+The light/dark theme toggle stores your choice under the key `site-theme` in your browser's local storage. It stays on your device.
+
+<details markdown="1">
+<summary>CardGame2D (legacy Google Play test app)</summary>
+
+This section applies to the CardGame2D test app on the Google Play Store. Effective 2023-01-23.
+
+- **Information collection.** The app may ask you to sign in with a Google Play account. That information is retained on your device and is not collected by me.
+- **Third-party services.** The app uses [Google Play Services](https://www.google.com/policies/privacy/), which may collect information used to identify you.
+- **Log data.** If the app encounters an error, Google Play Services may collect log data such as device IP address, device name, operating system version, app configuration, time and date of use, and other statistics.
+- **Cookies.** The app does not use cookies explicitly. Third-party libraries it uses may.
+- **Children.** The app is not directed at children under 13. Personal information found to have been provided by a child under 13 is deleted.
+- **Contact.** max.murphy11@gmail.com
+
+</details>
+
+### Contact
+
+max.murphy11@gmail.com
+
+</div>
+
+</div><!-- .privacy-wrap -->
+
+<p class="privacy-intro">Policies on this page may be updated. Each tab shows the date its policy was last changed.</p>
+
+{% include policy-tabs/script.html %}
