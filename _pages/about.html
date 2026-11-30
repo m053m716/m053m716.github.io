@@ -48,6 +48,12 @@ redirect_from:
     width: 100%;
   }
 
+  .navbar ul li.nav-sep {
+    height: 1px;
+    margin: 0.35rem 0.6rem;
+    background: var(--site-border, #555);
+  }
+
   .navbar ul li a {
     display: flex;
     align-items: center;
@@ -125,6 +131,14 @@ redirect_from:
     transform: translate(0, -50%);
   }
 
+  /* Eight links plus separators: shrink the icons on short viewports so the panel fits. */
+  @media (max-height: 820px) {
+    .navbar ul li a img.nav-icon {
+      width: 44px;
+      height: 44px;
+    }
+  }
+
   @media (max-width: 1100px) {
     .navbar {
       display: none;
@@ -151,13 +165,31 @@ redirect_from:
       </a>
     </li>
     <li>
+      <a href="https://arcade.murphylab.net" target="_blank" rel="noopener noreferrer" title="Muse Arcade: research games that record input and game state.">
+        <img src="{{ base_path }}/images/muse-arcade-icon.png" class="nav-icon"
+          alt="Muse Arcade">
+        <span class="nav-label">Muse Arcade</span>
+        <span class="nav-tooltip">A lobby of browser games that record input and game state for studies of motor learning and control.</span>
+      </a>
+    </li>
+    <li class="nav-sep" role="separator" aria-hidden="true"></li>
+    <li>
       <a href="https://tablet.nml.wtf" target="_blank" rel="noopener noreferrer" title="TabletHID turns tablet-style input into experiment-friendly controls.">
-        <img src="{{ base_path }}/images/tablet-hid-icon.svg" class="nav-icon"
+        <img src="{{ base_path }}/images/tablet-hid-icon.png" class="nav-icon"
           alt="TabletHID">
         <span class="nav-label">TabletHID</span>
         <span class="nav-tooltip">Tablet-style HID controls for touch-driven experiment and demo interfaces.</span>
       </a>
     </li>
+    <li>
+      <a href="https://myo.nml.wtf" target="_blank" rel="noopener noreferrer" title="MyoHID turns myoelectric gestures into Bluetooth HID input.">
+        <img src="{{ base_path }}/images/myohid-icon.png" class="nav-icon"
+          alt="MyoHID">
+        <span class="nav-label">MyoHID</span>
+        <span class="nav-tooltip">Android and iOS app that decodes Mudra-band gestures into Bluetooth mouse, keyboard and gamepad input.</span>
+      </a>
+    </li>
+    <li class="nav-sep" role="separator" aria-hidden="true"></li>
     <li>
       <a href="https://sims.nml.wtf" target="_blank" rel="noopener noreferrer" title="Biophysical simulations for muscles, motor pools, and reflex arcs.">
         <img src="{{ base_path }}/images/sims-icon.svg" class="nav-icon"
@@ -172,6 +204,15 @@ redirect_from:
           alt="Network Architecture Renderer">
         <span class="nav-label">Render</span>
         <span class="nav-tooltip">Neural network architecture diagrams and exportable figure panels for AI/ML work.</span>
+      </a>
+    </li>
+    <li class="nav-sep" role="separator" aria-hidden="true"></li>
+    <li>
+      <a href="https://painting.murphylab.net" target="_blank" rel="noopener noreferrer" title="The Painted Ways: a browser game set in a living painted world.">
+        <img src="{{ base_path }}/images/painted-ways-icon.png" class="nav-icon"
+          alt="The Painted Ways">
+        <span class="nav-label">Painted-Ways</span>
+        <span class="nav-tooltip">The Painted Ways: wander a living painted world, help its folk, and leave a little light behind.</span>
       </a>
     </li>
   </ul>
